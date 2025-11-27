@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking</title>
+</head>
+<body>
+    <h1>Schedule Your Holiday on Paradise Island</h1>
+    <a href="project.html" target="_blank">Home Page</a>&nbsp;&nbsp;
+    <a href="table2.html" target="_blank">Budget</a>
+    <br/><br/>
+    <form>
+        <!-- Fieldset -->
+        <fieldset>
+            <legend>Personal Info</legend>
+        <label for="Name">Full Name:</label>
+        <input
+        type="text"
+        id="Name"
+        name="full name"
+        required
+        />
+        <br /><br />
+        <label for="mail">Email:</label>
+        <input
+        type="email"
+        id="mail"
+        name="email"
+        required
+        placeholder="abc@gmail.com"
+        />
+        <br /><br />
+        <label for="tel">Phone:</label>
+        <input
+        type="tel"
+        id="tel"
+        placeholder="+91"
+        name="number"
+        required
+        />
+        <br /><br />
+        <label for="dob">Date of Birth:</label>
+        <input
+        type="date"
+        id="dob"
+        name="dob"
+        required
+        />
+
+    </fieldset>
+    <br /><br />
+         <!-- fieldset -->
+        <fieldset>
+            <legend>Trip Details</legend>
+        <label for="arr">Arrival:</label>
+        <input
+        type="datetime-local"
+        id="arr"
+        name="Arrival"
+        required
+         />
+         <br /><br />
+         <label for="dep">Departure:</label>
+         <input
+         type="datetime-local"
+         id="dep"
+         name="departure"
+         required
+         />
+         <br /><br />
+         <label for="tourist">No.of Traveller:</label>
+         <input
+         type="number" id="tourist"
+         max="10"
+         min="0"
+         /><br /><br />
+         <!--Accomodation Prefrences-select-->
+         <label for="pref">Accomodation Preferences</label>
+         <select id="pref"
+         name="accomodation">
+         <option value="hotel">Hotel</option>
+         <option value="resort">Resort</option>
+         <option value="guesthouse">Guest House</option>
+         <option value="villa">Villa</option>
+         ></select>
+         <br /><br />
+         <!--Prefered Activities -checkbox-->
+         <fieldset>
+         <legend><b>Preferred Activities</b></legend>
+         <input
+          type="checkbox"
+           id="snor" 
+           name="activities"
+           value="snorkelling"
+           />
+         <label for="snor">Snorkelling</label>
+         <br />
+         
+         <input 
+         type="checkbox"
+          id="hike"
+          name="activities"
+          value="hiking"
+          />
+         <label for="hike">Hiking</label>
+         <br />
+
+         <input 
+         type="checkbox"
+          id="spa"
+          name="activities"
+          value="spa"
+          />
+         <label for="spa">spa</label>
+        </fieldset>
+         <br /><br />
+
+         <!--onBoard  -radio -->
+
+         <p><b>Baby on Board?</b></p>
+         <input
+         type="radio"
+         id="babe"
+         name="onBoard"
+         value="yes"
+         />
+         <label for="babe">Yes</label>
+         <input
+         type="radio"
+         id="bab"
+         name="onBoard"
+         value="no"
+         />
+         <label for="bab">No</label>
+         <br />
+         <br />
+         <!-- Request Box -->
+
+         <p><b>Special Request </b></p>
+         <textarea 
+         name="request"
+         cols="40"
+         rows="8"
+         placeholder="Type your request"
+         ></textarea>
+        </fieldset>
+         <br />\
+         <!-- submit -->
+         <input
+         type="submit" />
+        
+    </form>
+</body>
+</html>
